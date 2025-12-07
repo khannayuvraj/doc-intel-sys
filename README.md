@@ -76,6 +76,3 @@ uvicorn api.server:app --reload
 - Vector search integration  
 - API endpoints  
 - Benchmark suite  
-
-## 👤 Maintainer
-Replace with your details.
